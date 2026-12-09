@@ -21,7 +21,9 @@ describe("developer utilities", () => {
 
   it("encodes and validates UTF-8 Base64 and percent-encoded URLs", () => {
     const encoded = runDeveloperTool("base64-encoder", "Daros 360 Tools 🚀");
-    expect(runDeveloperTool("base64-decoder", encoded)).toBe("Daros 360 Tools 🚀");
+    expect(runDeveloperTool("base64-decoder", encoded)).toBe(
+      "Daros 360 Tools 🚀",
+    );
     expect(() => runDeveloperTool("base64-decoder", "not base64!")).toThrow(
       /valid Base64/,
     );

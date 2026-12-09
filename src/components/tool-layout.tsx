@@ -85,8 +85,8 @@ export function ToolLayout({
           <p className="mt-3 leading-7 text-slate-600 dark:text-slate-300">
             Enter or upload your content above, configure the available options,
             and use the action button. Your result can be copied or downloaded
-            when available. Daros 360 Tools does not send your files or text to a
-            server.
+            when available. Daros 360 Tools does not send your files or text to
+            a server.
           </p>
         </article>
         <aside>

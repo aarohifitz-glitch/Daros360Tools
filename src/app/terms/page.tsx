@@ -26,11 +26,11 @@ export default function TermsPage() {
       <section className="mt-8">
         <h2 className="text-xl font-bold">Using Daros 360 Tools</h2>
         <p className="mt-3 leading-7 text-slate-600 dark:text-slate-300">
-          Daros 360 Tools provides browser-based utilities for common image, PDF, text,
-          development, calculation, and productivity tasks. You may use the
-          tools for lawful purposes and in accordance with these terms. You are
-          responsible for making sure you have the right to use any file or
-          content you process.
+          Daros 360 Tools provides browser-based utilities for common image,
+          PDF, text, development, calculation, and productivity tasks. You may
+          use the tools for lawful purposes and in accordance with these terms.
+          You are responsible for making sure you have the right to use any file
+          or content you process.
         </p>
       </section>
 
@@ -58,32 +58,33 @@ export default function TermsPage() {
       <section className="mt-8">
         <h2 className="text-xl font-bold">Availability and changes</h2>
         <p className="mt-3 leading-7 text-slate-600 dark:text-slate-300">
-          Daros 360 Tools is provided on an as-available basis. Features may change,
-          become unavailable, or be removed as the site is maintained. We do not
-          promise uninterrupted operation or that every tool will support every
-          browser, device, or file.
+          Daros 360 Tools is provided on an as-available basis. Features may
+          change, become unavailable, or be removed as the site is maintained.
+          We do not promise uninterrupted operation or that every tool will
+          support every browser, device, or file.
         </p>
       </section>
 
       <section className="mt-8">
         <h2 className="text-xl font-bold">Third-party content</h2>
         <p className="mt-3 leading-7 text-slate-600 dark:text-slate-300">
-          Daros 360 Tools may link to third-party sites or, in the future, display
-          clearly labelled advertising or affiliate recommendations. Third-party
-          sites and services are governed by their own terms and policies. If an
-          affiliate relationship is used, Daros 360 Tools may receive a commission; the
-          merchant sets product pricing and purchase terms.
+          Daros 360 Tools may link to third-party sites or, in the future,
+          display clearly labelled advertising or affiliate recommendations.
+          Third-party sites and services are governed by their own terms and
+          policies. If an affiliate relationship is used, Daros 360 Tools may
+          receive a commission; the merchant sets product pricing and purchase
+          terms.
         </p>
       </section>
 
       <section className="mt-8">
         <h2 className="text-xl font-bold">Disclaimers and liability</h2>
         <p className="mt-3 leading-7 text-slate-600 dark:text-slate-300">
-          To the extent permitted by applicable law, Daros 360 Tools is provided without
-          warranties, and Daros 360 Tools is not responsible for losses arising from
-          reliance on an unverified result, an interruption, or a third-party
-          service. Nothing in these terms limits a right or liability that
-          cannot legally be excluded.
+          To the extent permitted by applicable law, Daros 360 Tools is provided
+          without warranties, and Daros 360 Tools is not responsible for losses
+          arising from reliance on an unverified result, an interruption, or a
+          third-party service. Nothing in these terms limits a right or
+          liability that cannot legally be excluded.
         </p>
       </section>
 

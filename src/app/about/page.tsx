@@ -22,9 +22,10 @@ export default function AboutPage() {
       />
       <h1 className="text-4xl font-bold">About Daros 360 Tools</h1>
       <p className="mt-6 text-lg leading-8 text-slate-600 dark:text-slate-300">
-        Daros 360 Tools is a collection of practical online tools for everyday work,
-        study, and creative projects. The goal is to make common tasks easy to
-        find and straightforward to complete, without requiring an account.
+        Daros 360 Tools is a collection of practical online tools for everyday
+        work, study, and creative projects. The goal is to make common tasks
+        easy to find and straightforward to complete, without requiring an
+        account.
       </p>
 
       <section className="mt-10">
@@ -54,17 +55,18 @@ export default function AboutPage() {
           Supported image, PDF, text, and calculation tasks are processed on
           your device using browser APIs and client-side libraries. Results are
           available to copy or download; files and text are not uploaded to a
-          Daros 360 Tools processing service. Some operations depend on your device and
-          browser, so larger files may take longer or exceed available memory.
+          Daros 360 Tools processing service. Some operations depend on your
+          device and browser, so larger files may take longer or exceed
+          available memory.
         </p>
       </section>
 
       <section className="mt-10">
         <h2 className="text-2xl font-bold">Transparency</h2>
         <p className="mt-3 leading-7 text-slate-600 dark:text-slate-300">
-          Daros 360 Tools does not currently require accounts or display advertising by
-          default. If advertising or affiliate recommendations are introduced,
-          they will be clearly identified and described in the{" "}
+          Daros 360 Tools does not currently require accounts or display
+          advertising by default. If advertising or affiliate recommendations
+          are introduced, they will be clearly identified and described in the{" "}
           <Link
             href="/privacy-policy"
             className="font-semibold text-violet-700 underline dark:text-violet-300"

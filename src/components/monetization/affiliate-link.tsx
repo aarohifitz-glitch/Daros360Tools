@@ -13,8 +13,9 @@ function validateAffiliateUrl(href: string) {
 export function AffiliateDisclosure() {
   return (
     <p className="text-xs leading-5 text-slate-500 dark:text-slate-400">
-      Affiliate disclosure: Daros 360 Tools may earn a commission if you purchase
-      through this link. The merchant sets product pricing and purchase terms.
+      Affiliate disclosure: Daros 360 Tools may earn a commission if you
+      purchase through this link. The merchant sets product pricing and purchase
+      terms.
     </p>
   );
 }

@@ -23,8 +23,8 @@ export default function PricingPage() {
       </span>
       <h1 className="mt-3 text-4xl font-bold">Everything starts free</h1>
       <p className="mt-5 text-lg text-slate-600 dark:text-slate-300">
-        Daros 360 Tools currently provides its browser-based tools without subscriptions
-        or account requirements.
+        Daros 360 Tools currently provides its browser-based tools without
+        subscriptions or account requirements.
       </p>
       <div className="mt-8 rounded-3xl border border-slate-200 p-8 shadow-sm dark:border-slate-800">
         <strong className="text-3xl">$0</strong>
