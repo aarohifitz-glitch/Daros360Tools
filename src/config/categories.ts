@@ -1,0 +1,69 @@
+export type ToolCategoryId =
+  "image" | "pdf" | "text" | "developer" | "calculators" | "productivity";
+
+export type ToolCategory = {
+  id: ToolCategoryId;
+  name: string;
+  slug: string;
+  description: string;
+  accent: string;
+};
+
+export const categories: ToolCategory[] = [
+  {
+    id: "image",
+    name: "Image Tools",
+    slug: "image",
+    description: "Compress, resize, convert and edit images locally.",
+    accent: "from-blue-600 to-violet-600",
+  },
+  {
+    id: "pdf",
+    name: "PDF Tools",
+    slug: "pdf",
+    description: "Merge and organize PDF documents securely in your browser.",
+    accent: "from-violet-600 to-blue-600",
+  },
+  {
+    id: "text",
+    name: "Text Tools",
+    slug: "text",
+    description: "Clean, count, format and transform text instantly.",
+    accent: "from-blue-600 to-violet-600",
+  },
+  {
+    id: "developer",
+    name: "Developer Tools",
+    slug: "developer",
+    description:
+      "Format data and encode, decode and generate developer values.",
+    accent: "from-violet-600 to-blue-600",
+  },
+  {
+    id: "calculators",
+    name: "Calculators",
+    slug: "calculators",
+    description:
+      "Calculate percentages, dates, unit conversions, health and finance values.",
+    accent: "from-blue-600 to-violet-600",
+  },
+  {
+    id: "productivity",
+    name: "Productivity Tools",
+    slug: "productivity",
+    description: "Generate codes and useful values for everyday work.",
+    accent: "from-violet-600 to-blue-600",
+  },
+];
+
+export const categoryRegistry: ReadonlyMap<string, ToolCategory> = new Map(
+  categories.map((category) => [category.id, category]),
+);
+
+export function getCategoryById(id: string) {
+  return categoryRegistry.get(id);
+}
+
+export function getCategoryBySlug(slug: string) {
+  return categories.find((category) => category.slug === slug);
+}
