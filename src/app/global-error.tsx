@@ -42,7 +42,8 @@ export default function GlobalError({
             Something went wrong
           </h1>
           <p style={{ lineHeight: 1.6 }}>
-            Daros 360 Tools couldn&apos;t load the application. Please try again.
+            Daros 360 Tools couldn&apos;t load the application. Please try
+            again.
           </p>
           <button
             type="button"
