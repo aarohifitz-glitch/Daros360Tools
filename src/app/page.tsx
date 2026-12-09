@@ -183,8 +183,8 @@ export default function Home() {
         <div className="mx-auto grid max-w-7xl items-center gap-14 px-4 pb-16 pt-16 sm:px-6 sm:pb-20 sm:pt-20 lg:grid-cols-[1.08fr_0.92fr] lg:gap-10 lg:pb-24 lg:pt-24">
           <div className="relative z-10 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 rounded-full border border-violet-200/80 bg-white/80 px-3 py-1.5 text-xs font-semibold text-violet-800 shadow-sm dark:border-violet-900 dark:bg-slate-900/80 dark:text-violet-200">
-              <span className="size-1.5 rounded-full bg-emerald-500" />A smarter
-              way to get things done
+              <span className="size-1.5 rounded-full bg-emerald-500" />
+              Every Tool. One Destination.
             </div>
             <h1 className="mx-auto mt-6 max-w-2xl text-[2.7rem] leading-[1.08] font-bold tracking-[-0.055em] text-slate-950 sm:text-6xl lg:mx-0 dark:text-white">
               All Your Essential Tools
