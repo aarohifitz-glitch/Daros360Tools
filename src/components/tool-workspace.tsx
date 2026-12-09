@@ -3,6 +3,7 @@
 import dynamic from "next/dynamic";
 import { useState, type ReactNode } from "react";
 import { MarkdownPreview } from "@/components/markdown-preview";
+import { Logo } from "@/components/logo";
 import type { ToolDefinition } from "@/config/tools";
 import {
   calculateAge,
@@ -67,9 +68,10 @@ function ToolLoading({ label }: { label: string }) {
   return (
     <div
       role="status"
-      className="grid min-h-60 place-items-center rounded-xl bg-slate-50 text-sm text-slate-500 dark:bg-slate-950 dark:text-slate-400"
+      className="flex min-h-60 flex-col items-center justify-center gap-3 rounded-xl bg-slate-50 text-sm text-slate-500 dark:bg-slate-950 dark:text-slate-400"
     >
-      Loading {label} tools...
+      <Logo variant="mark" className="size-10" />
+      <span>Loading {label} tools · Daros 360 Tools</span>
     </div>
   );
 }
