@@ -12,7 +12,7 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#2563EB",
     icons: [
       {
-        src: "/brand/daros-360-mark.png",
+        src: "/branding/daros-360-icon.png",
         sizes: "429x426",
         type: "image/png",
       },

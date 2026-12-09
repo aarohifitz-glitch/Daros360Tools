@@ -23,6 +23,7 @@ npm run build
 
 ## Architecture
 
+- Approved branding assets live in `public/branding` and are rendered through the reusable `Logo` component
 - Static tool and category metadata is maintained in `src/config`
 - `toolRegistry` and `categoryRegistry` provide typed ID/slug lookups
 - Search, category filters, sorting, favorites and recently used tools share the registry

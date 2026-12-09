@@ -105,7 +105,8 @@ Every Tool. One Destination.
 
 Branding requirements:
 
-- Use the approved logo asset through a reusable Logo component.
+- Use the approved logo assets at `public/branding/daros-360-logo.png` and
+  `public/branding/daros-360-icon.png` through a reusable Logo component.
 - Provide full-logo and compact-icon variants; use the full logo in the desktop header and footer.
 - Use the compact icon on small screens and as the browser favicon.
 - Do not create duplicate logo artwork or display the former brand.

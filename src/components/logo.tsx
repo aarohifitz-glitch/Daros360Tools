@@ -5,13 +5,13 @@ type LogoVariant = "full" | "mark";
 
 const logoAssets = {
   full: {
-    src: "/brand/daros-360-tools.png",
+    src: "/branding/daros-360-logo.png",
     alt: "Daros 360 Tools — Every Tool. One Destination.",
     width: 1045,
     height: 426,
   },
   mark: {
-    src: "/brand/daros-360-mark.png",
+    src: "/branding/daros-360-icon.png",
     alt: "Daros 360 Tools",
     width: 429,
     height: 426,
