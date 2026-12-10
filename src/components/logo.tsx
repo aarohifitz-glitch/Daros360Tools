@@ -38,7 +38,7 @@ export function Logo({
       alt={asset.alt}
       width={asset.width}
       height={asset.height}
-      sizes={variant === "full" ? "200px" : "48px"}
+      sizes={variant === "full" ? "210px" : "60px"}
       className={className}
       style={style}
     />
