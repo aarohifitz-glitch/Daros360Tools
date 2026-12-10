@@ -19,26 +19,20 @@ export function Header() {
   }
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950">
-      <div className="mx-auto flex h-20 max-w-7xl items-center gap-4 px-4 sm:h-[104px] sm:px-6">
+    <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-950/90">
+      <div className="mx-auto flex h-24 max-w-7xl items-center gap-4 px-4 sm:px-6">
         <Link
           href="/"
           className="flex shrink-0 items-center gap-2.5"
           aria-label="Daros 360 Tools home"
         >
           <span className="rounded-xl bg-white p-1">
-            <Logo
-              className="hidden h-[84px] w-auto object-contain sm:block"
-              variant="full"
-            />
-            <Logo
-              className="size-[60px] object-contain sm:hidden"
-              variant="mark"
-            />
+            <Logo className="hidden h-auto w-[198px] sm:block" variant="full" />
+            <Logo className="size-12 sm:hidden" variant="mark" />
           </span>
         </Link>
         <nav
-          className="ml-6 hidden items-center gap-6 text-[13px] font-medium text-slate-600 lg:flex xl:gap-7 dark:text-slate-300"
+          className="ml-8 hidden items-center gap-7 text-[13px] font-medium text-slate-600 lg:flex dark:text-slate-300"
           aria-label="Main navigation"
         >
           <Link href="/tools" className="transition-colors hover:text-blue-600">
