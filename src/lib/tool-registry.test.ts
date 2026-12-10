@@ -116,6 +116,13 @@ describe("static tool registry", () => {
     );
   });
 
+  it("publishes the JSON formatter route with viewer metadata", () => {
+    const tool = getToolBySlug("json-formatter", "developer");
+    expect(tool?.name).toBe("JSON Viewer & Formatter");
+    expect(tool?.seoTitle).toContain("JSON Viewer & Formatter");
+    expect(tool?.keywords).toContain("jsonpath explorer");
+  });
+
   it("registers all eight calculator tools as active utilities", () => {
     expect(
       getToolsByCategory("calculators")

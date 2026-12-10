@@ -50,7 +50,6 @@ const textTools = new Set([
   "sort-lines",
 ]);
 const developerTools = new Set([
-  "json-formatter",
   "json-validator",
   "base64-encoder",
   "base64-decoder",
@@ -63,6 +62,14 @@ const developerTools = new Set([
   "color-converter",
   "markdown-previewer",
 ]);
+
+const JsonViewer = dynamic(
+  () =>
+    import("@/components/json-viewer/json-viewer").then(
+      (module) => module.JsonViewer,
+    ),
+  { loading: () => <ToolLoading label="JSON viewer" /> },
+);
 
 function ToolLoading({ label }: { label: string }) {
   return (
@@ -1263,6 +1270,7 @@ function formatCount(value: number, unit: string) {
 export function ToolWorkspace({ tool }: { tool: ToolDefinition }) {
   if (textTools.has(tool.slug))
     return <TextTool key={tool.slug} slug={tool.slug} />;
+  if (tool.slug === "json-formatter") return <JsonViewer key={tool.slug} />;
   if (developerTools.has(tool.slug)) return <DeveloperTool slug={tool.slug} />;
   if (
     [

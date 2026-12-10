@@ -13,8 +13,10 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
+    "@monaco-editor/react": "^4.7.0",
     "jsbarcode": "^3.12.3",
     "jszip": "^3.10.2",
+    "monaco-editor": "^0.58.0",
     "next": "16.5.1",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^5.4.394",
