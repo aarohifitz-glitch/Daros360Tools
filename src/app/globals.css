@@ -18,10 +18,12 @@
 :root {
   --background: #ffffff;
   --foreground: #1f2937;
+  color-scheme: light;
 }
 .dark {
   --background: #101827;
   --foreground: #f8fafc;
+  color-scheme: dark;
 }
 html {
   scroll-behavior: smooth;

@@ -1,36 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { GlobalSearch } from "./global-search";
 import { Logo } from "./logo";
 
 export function Header() {
-  const [dark, setDark] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  useEffect(() => {
-    let saved: string | null = null;
-    try {
-      saved = localStorage.getItem("daros-360-tools-theme");
-      if (saved === null) {
-        saved = localStorage.getItem("toolora-theme");
-        if (saved !== null) {
-          localStorage.setItem("daros-360-tools-theme", saved);
-          localStorage.removeItem("toolora-theme");
-        }
-      }
-    } catch {
-      saved = null;
-    }
-    const enabled = saved === "dark";
-    document.documentElement.classList.toggle("dark", enabled);
-    queueMicrotask(() => setDark(enabled));
-  }, []);
-
   function toggleTheme() {
-    const enabled = !dark;
-    setDark(enabled);
+    const enabled = !document.documentElement.classList.contains("dark");
     document.documentElement.classList.toggle("dark", enabled);
     try {
       localStorage.setItem("daros-360-tools-theme", enabled ? "dark" : "light");
@@ -93,38 +72,35 @@ export function Header() {
             type="button"
             onClick={toggleTheme}
             className="grid size-10 shrink-0 place-items-center rounded-xl border border-slate-200 text-slate-600 transition hover:border-violet-200 hover:bg-violet-50 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-900"
-            aria-label={dark ? "Use light theme" : "Use dark theme"}
+            aria-label="Toggle light and dark themes"
           >
-            {dark ? (
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                className="size-[18px]"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.7"
-              >
-                <circle cx="12" cy="12" r="4" />
-                <path
-                  d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
-                  strokeLinecap="round"
-                />
-              </svg>
-            ) : (
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                className="size-[18px]"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.7"
-              >
-                <path
-                  d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.6 8.6 0 1 0 20.2 15.4Z"
-                  strokeLinejoin="round"
-                />
-              </svg>
-            )}
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              className="size-[18px] dark:hidden"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.7"
+            >
+              <path
+                d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.6 8.6 0 1 0 20.2 15.4Z"
+                strokeLinejoin="round"
+              />
+            </svg>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              className="hidden size-[18px] dark:block"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.7"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
+                strokeLinecap="round"
+              />
+            </svg>
           </button>
           <button
             type="button"

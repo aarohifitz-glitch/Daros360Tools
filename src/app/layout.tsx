@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/header";
@@ -16,6 +17,23 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
   preload: false,
 });
+
+const themeInitializationScript = `
+  (function () {
+    var theme = null;
+    try {
+      theme = localStorage.getItem("daros-360-tools-theme");
+      if (theme === null) {
+        theme = localStorage.getItem("toolora-theme");
+        if (theme !== null) {
+          localStorage.setItem("daros-360-tools-theme", theme);
+          localStorage.removeItem("toolora-theme");
+        }
+      }
+    } catch (error) {}
+    document.documentElement.classList.toggle("dark", theme === "dark");
+  })();
+`;
 
 export const metadata: Metadata = {
   applicationName: "Daros 360 Tools",
@@ -49,8 +67,12 @@ export default function RootLayout({
     <html
       lang="en"
       className={`${geistSans.className} ${geistMono.variable} h-full antialiased`}
+      suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col">
+        <Script id="daros-theme-initialization" strategy="beforeInteractive">
+          {themeInitializationScript}
+        </Script>
         <SiteStructuredData />
         <Header />
         <div className="flex-1">{children}</div>
